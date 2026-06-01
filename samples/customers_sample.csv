@@ -1,0 +1,4 @@
+name,phone,email,policy_number,follow_up_date,template_name,notes
+John Doe,9876543210,john@example.com,POL001,2026-05-23,follow_up_reminder,Premium due
+Jane Smith,9123456789,jane@example.com,POL002,2026-05-24,follow_up_reminder,Renewal reminder
+Robert Brown,9988776655,,POL003,2026-05-25,follow_up_reminder,
